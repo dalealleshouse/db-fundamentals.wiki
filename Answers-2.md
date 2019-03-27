@@ -30,4 +30,4 @@ replicated across 100 database nodes.
 > User B would be unaffected by User A's update had the designers chosen to
 > prioritize response time over consistency.
 
-[[Go Back|CAP Theorem#quiz-1]]
+[[Go Back|PACELC Theorem#quiz-2]]

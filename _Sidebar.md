@@ -1,3 +1,4 @@
-[[Home]]
-
-[[Cap Theorem]]
+- [[Home]]
+- Theory
+    * [[Cap Theorem]]
+    * [[PACELC Theorem]]

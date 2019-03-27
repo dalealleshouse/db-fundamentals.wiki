@@ -13,18 +13,22 @@ Origins
 - Formal proof published (rendering it a theorem) in 2002 by Seth Gilbert and
     Nancy Lynch of MIT
 
-Stated Succinctly: A Database can only have two out of three CAP quality
-attributes, so choose wisely...
+Stated Succinctly: In the event of a partition, systems can only have two out of
+three CAP quality attributes, so choose wisely...
 
 ![CAP Theorem](CAP-Theorem.png)
 
+> #### Aside
+>
+> It is a common held misconception that CAP imposes constraints on the system
+> during normal operation. This is blatantly false. The limitations are ONLY
+> valid in the event of a network/hardware failure.
+
 Consistency (Gilbert and Lynch use the work "atomic" as a synonym)
-- All nodes share exactly the same data at all times
-- Read operations will always return the value of the last write operation
-- Transactions start and end in a consistent state
+- All nodes share the same data at all times
 
 Availability
-- Every request receives an immediate response
+- Every request receives a response
 
 Partition Tolerance
 - Assuming data is distributed across many nodes; a "partition" is an event that
@@ -32,8 +36,6 @@ Partition Tolerance
     to continue to operate when a partition occurs.
 - "No set of failures less than total network failure is allowed to cause the
     system to respond incorrectly" (Gilbert and Lynch)
-
-CAP generally becomes a concern when an application scales.
 
 What happens when you forgo...
 - Consistency
@@ -77,9 +79,9 @@ WARNING: This is just an abstraction!
 > 1. Social media applications
 > 1. Content management
 > 1. Online sales inventory
-> 1. The app you're currently working
+> 1. The app you're currently working on
 >
-> [[Answers 1]]
+> [[Answers|Answers 1]]
 
 Bonus Content:
 

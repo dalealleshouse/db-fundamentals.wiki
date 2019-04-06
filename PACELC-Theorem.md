@@ -57,6 +57,7 @@ Assumption: Highly available systems must replicate data across a network
     ![PACELC Latency](pacelc-latency.png)
 
 Reality Check
+- If all replicas reside in a single data center, the trade offs are negligible
 - Consistency delays in a properly provisioned and configured system are
     typically measured in milliseconds (the key phrase here being "properly
     provisioned and configured").

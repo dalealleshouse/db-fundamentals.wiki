@@ -1,3 +1,6 @@
+The previous two sections have  b
+
+
 
 ACID: Atomicity, Consistency, Isolation (consumers will never see intermediate
 state from another consumer), and Durability
@@ -9,6 +12,7 @@ state from another consumer), and Durability
 - Availability?
 - Conservative (pessimistic)
 - Difficult evolution (eg schema)
+
 BASE: Basically Available Soft-state Eventual consistency
 - Weak consistency (stale data OK)
 - Availability first

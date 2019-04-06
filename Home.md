@@ -20,3 +20,5 @@ choose an appropriate database technology for his/her application.
     * [[NoSQL on Postgre]]
 - [[Conclusion]]
 - [[Bibliography]]
+
+[[Next|Introduction]]

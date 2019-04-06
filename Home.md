@@ -21,4 +21,4 @@ choose an appropriate database technology for his/her application.
 - [[Conclusion]]
 - [[Bibliography]]
 
-[[Next|Introduction]]
+[[NEXT|Introduction]]

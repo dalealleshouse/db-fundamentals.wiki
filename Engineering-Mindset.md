@@ -18,4 +18,4 @@ provides to end users
 Goal of every software programmer: Choose the simplest technology that meets the
 need
 
-[[<- BACK|Introduction]]-[[NEXT ->|Theory]]
+[[<- BACK|Introduction]] - [[NEXT ->|Theory]]

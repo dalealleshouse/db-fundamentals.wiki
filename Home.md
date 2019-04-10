@@ -11,6 +11,7 @@ choose an appropriate database technology for his/her application.
     * [[CAP Theorem]]
     * [[PACELC Theorem]]
     * [[ACID vs BASE]]
+    * [[Indexes]]
     * [[Relational Database Generalities]]
     * [[NoSQL Generalities]]
 - [[Practice]] (including super cool coding exercises)
@@ -21,4 +22,4 @@ choose an appropriate database technology for his/her application.
 - [[Conclusion]]
 - [[Bibliography]]
 
-[[NEXT|Introduction]]
+[[NEXT ->|Introduction]]

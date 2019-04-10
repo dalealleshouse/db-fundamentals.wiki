@@ -1,20 +1,33 @@
-# CAP Theorem (AKA Brewer's Theorem)
+## Ubiquitous Language
+- High Availability (HA): The ability of a system to remain operational over a
+    long length of time. Typically implies redundancies that allow the system to
+    continue to operate in the event of a failure of any of its constituent
+    components.
+- Network Partition: Failure condition that results in failed communication
+    between nodes.
 
-CAVEAT EMPTOR:
-- CAP applies to any distributed system; however, it is commonly relegated to
-    database systems.
-- In the interest of time and utility, minutia is neglected. Please read the
-    original papers listed in the bibliography for a full treatment of the
-    material.
+## Understand Your Requirements
+This first questions when choosing a database solution:
 
+- Is a single point of failure an acceptable risk?
+- Is HA a requirement (SLA)?
+
+The CAP theorem imposes hard limits on HA. As usual, you can't enjoy benefits
+without suffering a trade off.
+
+## CAP Theorem (AKA Brewer's Theorem)
 Origins
 - Conceived in 1998 by Eric Brewer of Berkeley as a response to burgeoning "web
     scale" problem.
 - Formal proof published (rendering it a theorem) in 2002 by Seth Gilbert and
     Nancy Lynch of MIT
 
-Stated Succinctly: In the event of a partition, systems can only have two out of
-three CAP quality attributes, so choose wisely...
+Possibly one of the most misunderstood theorems in software engineering.
+- Reading 10 random sources on the internet, it was obvious that none of them
+    had read the original paper.
+
+Stated Succinctly: In the event of a network partition, systems can only have
+two out of three CAP quality attributes, so choose wisely...
 
 ![CAP Theorem](CAP-Theorem.png)
 
@@ -29,11 +42,11 @@ Consistency (Gilbert and Lynch use the work "atomic" as a synonym)
 
 Availability
 - Every request receives a response
+- CAP makes no comment on latency; however, in the event that it causes of a
+    timeout, latency equates to unavailability
 
 Partition Tolerance
-- Assuming data is distributed across many nodes; a "partition" is an event that
-    renders any node in the system unavailable. Tolerance is a system's ability
-    to continue to operate when a partition occurs.
+- A system's ability to continue to operate when a network partition occurs.
 - "No set of failures less than total network failure is allowed to cause the
     system to respond incorrectly" (Gilbert and Lynch)
 
@@ -82,10 +95,3 @@ WARNING: This is just an abstraction!
 > 1. The app you're currently working on
 >
 > [[Answers|Answers 1]]
-
-Bonus Content:
-
-Dissenting Opinion - 
-http://guysblogspot.blogspot.com/2008/09/cap-solution-proving-brewer-wrong.html
-- Dale's analysis - the "disconnect" is a failure to clearly define terms and a
-    misunderstanding of the abstract concept.

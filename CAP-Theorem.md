@@ -95,3 +95,5 @@ WARNING: This is just an abstraction!
 > 1. The app you're currently working on
 >
 > [[Answers|Answers 1]]
+
+[[<- BACK|Theory]] - [[NEXT ->|PACELC Theorem]]

@@ -11,7 +11,7 @@
 
 ## Understand Your Requirements
 CAP models the unavoidable real-world limitations associated with building a
-highly available system. Another important requirement is throughput
+highly available system. Another important requirement is throughput/latency
 characteristics.
 
 - What are the throughput requirements?

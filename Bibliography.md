@@ -10,3 +10,9 @@
 - The Falutin' Index, Embedded Systems Programming, May 1992 - P.J. Plauger
 - A Philosophy of Software Design - John Ousterhout
     (https://www.amazon.com/Philosophy-Software-Design-John-Ousterhout/dp/1732102201/ref=tmm_pap_swatch_0)
+- Designing Data-Intensive Applications: The Big Ideas Behind Reliable,
+    Scalable, and Maintainable Systems - Martin Kleppmann
+    (https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable-ebook/dp/B06XPJML5D/)
+- Seven Databases in Seven Weeks: A Guide to Modern Databases and the NoSQL
+    Movement - Luc Perkins, Eric Redmond, and Jim Wilson
+    (https://www.amazon.com/Seven-Databases-Weeks-Modern-Movement-ebook/dp/B07CYLX6FD/)

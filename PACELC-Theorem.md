@@ -1,4 +1,31 @@
-PACELC Theorem is an extension of the CAP Theorem
+## Ubiquitous Language
+- Performance: amount of time required to complete a single request.
+- Throughput: the number of transactions that can be completed in a period of
+    time.
+
+> Aside:
+>
+> Although it is not intuitive, in a distributed system improved performance
+> does not equate to improved throughput. In fact, they are often inversely
+> related.
+
+## Understand Your Requirements
+CAP models the unavoidable real-world limitations associated with building a
+highly available system. Another important requirement is throughput
+characteristics.
+
+- What are the throughput requirements?
+- What is a tolerable amount of latency?
+
+> Aside:
+>
+> Unless you are measuring throughput in hundreds of requests per second or
+> performance in terms of microseconds, this isn't that important...
+
+The PACELC theorem imposes hard limits on latency.
+
+## PACELC Theorem
+Extension of the CAP Theorem
 
 Origin
 - Conceived in 2012 by Daniel J. Abadi of Yale (Please read this GREAT article
@@ -37,7 +64,7 @@ collisions.
             timeout
         - A request is unavailable when latency leads to a timeout
     * Make sure you understand how author's define latency/availability because
-        they are often equated
+        they are often conflated
 - PACELC consistency's definition is consistent (pun partially intended) with
     CAP's
 
@@ -91,3 +118,5 @@ Reality Check
 >     books by the same poetic genius.
 >
 > [[Answers|Answers 2]]
+
+[[<- BACK|CAP Theorem]] - [[NEXT ->|ACID vs BASE]]

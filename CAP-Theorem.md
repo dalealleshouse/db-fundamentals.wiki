@@ -3,17 +3,8 @@
     long length of time. Typically implies redundancies that allow the system to
     continue to operate in the event of a failure of any of its constituent
     components.
-- Network Partition: Failure condition that results in failed communication
-    between nodes.
-
-## Understand Your Requirements
-This first questions when choosing a database solution:
-
-- Is a single point of failure an acceptable risk?
-- Is HA a requirement (SLA)?
-
-The CAP theorem imposes hard limits on HA. As usual, you can't enjoy benefits
-without suffering a trade off.
+- Network Partition: Failure condition that results in an inability of nodes to
+    communicate.
 
 ## CAP Theorem (AKA Brewer's Theorem)
 Origins
@@ -26,8 +17,9 @@ Possibly one of the most misunderstood theorems in software engineering.
 - Reading 10 random sources on the internet, it was obvious that none of them
     had read the original paper.
 
-Stated Succinctly: In the event of a network partition, systems can only have
-two out of three CAP quality attributes, so choose wisely...
+Stated Succinctly: In the event of a network partition, distributed systems can
+only have two out of three CAP quality attributes, so choose wisely...
+- *Distributed* is a key word here, CAP does not apply to single node systems
 
 ![CAP Theorem](CAP-Theorem.png)
 
@@ -38,10 +30,12 @@ two out of three CAP quality attributes, so choose wisely...
 > valid in the event of a network/hardware failure.
 
 Consistency (Gilbert and Lynch use the work "atomic" as a synonym)
-- All nodes share the same data at all times
+- Naively stated, all nodes share the same data at all times
+- Specifically, linearizability or sequential consistency
 
 Availability
-- Every request receives a response
+- Naively stated, every request receives a response
+- All non-failed nodes on any side of a network partition respond to requests.
 - CAP makes no comment on latency; however, in the event that it causes of a
     timeout, latency equates to unavailability
 
@@ -78,6 +72,15 @@ WARNING: This is just an abstraction!
 ![Magritte Pipe](MagrittePipe.jpg)
 - In reality, the CAP quality attributes aren't a binary proposition
 - More like dials than light switches
+- "The modern CAP goal should be to maximize combinations of consistency and
+    availability that make sense for the specific application." - Eric Brewer
+
+## Understand Your Requirements
+This first questions when choosing a database solution:
+
+- Is a single point of failure an acceptable risk?
+- In the event of a failure (rare condition) what is most important, consistency
+    or availability?
 
 > #### KEY CONCEPT:
 >

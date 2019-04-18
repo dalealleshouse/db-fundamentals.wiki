@@ -31,6 +31,7 @@ The Engineering Mindset:
     * Predicting the future is adding complexity because it *may* be required at
         some undetermined point in the future.
     * Admittedly, there is a certain amount of judgement involved. 
+    * There is nothing wrong with solutions that evolve
 
 > #### Key Concept
 >
@@ -39,8 +40,8 @@ The Engineering Mindset:
 > perspective.
 
 More Resources for the Brave the True:
-- A Philosophy of Software Design by John Ousterhout
 - The Falutin' Index, Embedded Systems Programming, May 1992 by P.J. Plauger
+- A Philosophy of Software Design by John Ousterhout
 - The Effective Engineer: How to Leverage Your Efforts In Software Engineering
     to Make a Disproportionate and Meaningful Impact by Edmond Lau
 

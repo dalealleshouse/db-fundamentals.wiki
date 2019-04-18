@@ -4,14 +4,17 @@
 > I dare you ask such a question! I am an engineer and therefore I evaluate
 > trade offs in the context of the system in question. It's nonsensical to make
 > value judgements about a consistency model outside of an application context.
-> Anything else is myopic. I say good day to you!
+> I say good day to you!
 
 2. Consider a banking system that maintains financial accounts. Below is the SQL
    code for transferring money from one account to another. 
 
     ```sql
+    BEGIN TRANSACTION
     UPDATE accounts SET balance = balance -1000 WHERE account_num = 138
     UPDATE accounts SET balance = balance +1000 WHERE account_num = 1138
+    // assume there is error handling to roll back transaction here...
+    COMMIT TRANSACTION
     ```
 
     Assume there is a system failure after the first operation.

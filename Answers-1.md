@@ -9,8 +9,8 @@ partition tolerance) to forgo for each use case:
 > Consistency, there is very little harm that can come from stale social media
 > content
 3. Content management
-> Consistency, it is better to serve stale content than serve immediately than
-> force users to wait for a partition to recover
+> Consistency, it is better to serve stale content immediately than force users
+> to wait for a partition to recover
 4. Online sales inventory
 > Availability, selling the same item twice could result in significant customer
 > dissatisfaction. However, this could be a bit of a judgement call...

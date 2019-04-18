@@ -6,19 +6,19 @@ replicated across 100 database nodes.
 
 1. For this question, assume the system designers have chosen to prioritize
    response times over consistency. What are the possible results for the
-   following sequence of actions.
+   following sequence of actions?
   - User adds a book to the catalog from the "add book" page
   - User immediately navigates to the catalog page to find the added book
 > The user could immediately see the added book in the catalog if the request
 > node has already processed the update. On the other hand, the user may not be
-> unable to find it initially.
+> able to find it initially.
 >
 > Had the system designers chosen consistency, the page may have seemed
 > unresponsive, but the book would definitely be available immediately.
 
 2. For this question, assume the system designers have chosen to prioritize
    consistency over response time. What is the possible result of the following
-   sequence of events.
+   sequence of events?
   - User A, located in the US, decides to do a mass update on books written by
     the venerable poet Flying Monkey Itch.
   - Microseconds later, User B, located in Australia, decides to display all

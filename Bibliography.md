@@ -16,3 +16,5 @@
 - Seven Databases in Seven Weeks: A Guide to Modern Databases and the NoSQL
     Movement - Luc Perkins, Eric Redmond, and Jim Wilson
     (https://www.amazon.com/Seven-Databases-Weeks-Modern-Movement-ebook/dp/B07CYLX6FD/)
+- CAP Twelve Years Later: How the "Rules" Have Changed - Eric Brewer
+    (https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed)

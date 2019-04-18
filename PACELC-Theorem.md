@@ -9,21 +9,6 @@
 > does not equate to improved throughput. In fact, they are often inversely
 > related.
 
-## Understand Your Requirements
-CAP models the unavoidable real-world limitations associated with building a
-highly available system. Another important requirement is throughput/latency
-characteristics.
-
-- What are the throughput requirements?
-- What is a tolerable amount of latency?
-
-> Aside:
->
-> Unless you are measuring throughput in hundreds of requests per second or
-> performance in terms of microseconds, this isn't that important...
-
-The PACELC theorem imposes hard limits on latency.
-
 ## PACELC Theorem
 Extension of the CAP Theorem
 
@@ -46,8 +31,6 @@ constraints inherit in data redundancy during normal operation.
 
 Stated Succinctly: In the absence of a partition, the choice must be made
 between latency and consistency.
-- CAP's trade-offs are a result of failures
-- PACELC's trade-offs are the result of the *possibility* of failure
 
 ![PACELC](pacelc.png)
 
@@ -69,17 +52,18 @@ collisions.
     CAP's
 
 Assumption: Highly available systems must replicate data across a network
+- CAP's trade-offs are a result of failures, PACELC's trade-offs are the result
+    of the *possibility* of failure
 - Replicating data takes time, which equates to latency
 - Avoiding much minutia, there are two options:
-    * On every request, block all other reads and writes until data is
+    1. On every request, block all other reads and writes until data is
         consistent across all nodes
-    * Requisite for transaction support
-    * Significant complexity involved
-
+        - Requisite for transaction support
+        - Significant complexity involved
     ![PACELC Consistency](pacelc-consistency.png)
-    * Serve request with available data, which could be stale, trust data will
+    2. Serve request with available data, which could be stale, trust data will
         be become eventually consistent.
-    * Simple
+        - Simple
 
     ![PACELC Latency](pacelc-latency.png)
 
@@ -90,6 +74,20 @@ Reality Check
     provisioned and configured").
 - Similar to CAP, these are not binary constructs. There are many methods for
     tuning each quality attribute.
+
+> Aside:
+>
+> Unless you are measuring throughput in hundreds of requests per second or
+> performance in terms of microseconds, this isn't that important...
+
+## Understand Your Requirements
+CAP models the unavoidable real-world limitations associated with building a
+highly available system. Another important requirement is throughput/latency
+characteristics.
+
+- What are the throughput requirements?
+- What is a tolerable amount of latency?
+
 
 > #### KEY CONCEPT
 >
@@ -105,13 +103,13 @@ Reality Check
 >
 > 1. For this question, assume the system designers have chosen to prioritize
 >    response times over consistency. What are the possible results for the
->    following sequence of actions.
+>    following sequence of actions?
 >   - User adds a book to the catalog from the "add book" page
 >   - User immediately navigates to the catalog page to find the added book
 >
 > 2. For this question, assume the system designers have chosen to prioritize
->    consistency over response time. What is the possible result of the
->    following sequence of events.
+>    consistency over response time. What are the possible results of the
+>    following sequence of events?
 >   - User A, located in the US, decides to do a mass update on books written by
 >     the venerable poet Flying Monkey Itch.
 >   - Microseconds later, User B, located in Australia, decides to display all

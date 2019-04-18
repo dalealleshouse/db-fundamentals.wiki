@@ -27,4 +27,4 @@
     > failure, then the first operation *may* be persisted. The data will need
     > to be manually repaired.
 
-[[Go Back|ACID vs BASE#quiz-1]]
+[[Go Back|ACID vs BASE#quiz-3]]

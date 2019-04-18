@@ -23,7 +23,7 @@ ACID defined:
 - **Durable**: The results of applying a transaction are guaranteed to be
     written to permanent storage
 
-> Aside
+> #### Aside
 >
 > The *C* in ACID is an entirely different concept than Consistency as described
 > by CAP
@@ -35,7 +35,7 @@ Implications:
 - Requires sophisticated locking mechanisms.
 - Horizontal scale and redundancy are necessarily complex.
 
-> Aside
+> #### Aside
 >
 > It's important to consider CAP and PACELC in conjunction with transactions.
 > Transactions necessarily prioritize CAP consistency. As learned in the
@@ -64,7 +64,7 @@ Implications:
 - Simple to horizontally scale and replicate.
 - Users will always get a response; however, it may consist of stale data.
 
-> Aside
+> #### Aside
 >
 > The chosen consistency model has profound implications on the way applications
 > are written. It's of the utmost important that developers understand and

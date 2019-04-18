@@ -3,7 +3,7 @@
 - Throughput: the number of transactions that can be completed in a period of
     time.
 
-> Aside:
+> #### Aside
 >
 > Although it is not intuitive, in a distributed system improved performance
 > does not equate to improved throughput. In fact, they are often inversely
@@ -34,7 +34,7 @@ between latency and consistency.
 
 ![PACELC](pacelc.png)
 
-> KEY CONCEPT:
+> #### KEY CONCEPT
 >
 > From here forward, assume we are discussing systems under normal operating
 > conditions
@@ -75,7 +75,7 @@ Reality Check
 - Similar to CAP, these are not binary constructs. There are many methods for
     tuning each quality attribute.
 
-> Aside:
+> #### Aside
 >
 > Unless you are measuring throughput in hundreds of requests per second or
 > performance in terms of microseconds, this isn't that important...

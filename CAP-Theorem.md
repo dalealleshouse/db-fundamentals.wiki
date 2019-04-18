@@ -82,7 +82,7 @@ This first questions when choosing a database solution:
 - In the event of a failure (rare condition) what is most important, consistency
     or availability?
 
-> #### KEY CONCEPT:
+> #### KEY CONCEPT
 >
 > The CAP Theorem succinctly describes the engineering trade offs to consider
 > when designing a distributed system. There is no "ideal configuration". 

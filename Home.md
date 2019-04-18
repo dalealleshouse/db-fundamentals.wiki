@@ -18,7 +18,7 @@ choose an appropriate database technology for his/her application.
     * [[PostgreSQL]]
     * [[Redis]]
     * [[MongoDB]]
-    * [[NoSQL on Postgre]]
+    * [[NoSQL on PostgreSQL]]
 - [[Conclusion]]
 - [[Bibliography]]
 

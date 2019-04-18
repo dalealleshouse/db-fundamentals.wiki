@@ -1,0 +1,1 @@
+[[<- BACK|Indexes]] - [[NEXT ->|NoSQL Generalities]]

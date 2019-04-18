@@ -34,7 +34,7 @@ Index Organized Tables
 - All data is stored sorted by the clustered index
 - Slightly slower inserts
     * Data must be inserted at the appropriate location
-- Search operations involving the primary key are lighting fast
+- Search operations involving the index key are lighting fast
     * Sorted data facilitates a binary search algorithm
     * ![O(log n)](https://latex.codecogs.com/gif.latex?O(\log_{2}n)) operation
 - Search operations that do not involve a clustered index are still abysmal

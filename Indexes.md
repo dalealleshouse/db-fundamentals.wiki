@@ -84,4 +84,3 @@ More Resources for the Brave and True:
 - MongoDB Repo: https://github.com/mongodb/mongo
 
 [[<- BACK|ACID vs BASE]] - [[NEXT ->|Relational Database Generalities]]
-

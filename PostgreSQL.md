@@ -9,7 +9,7 @@ Backstory
     * Picked us as open source as Postgres95 in 1995
     * Renamed to PostgreSQL in 1996 when SQL support was added
 
-Attributes
+What You Need to Know
 - Horizontal scale and sharding are notoriously difficult
     * Intended to run as a single server with no partition tolerance
 - Trade-offs
@@ -27,7 +27,7 @@ Extras
 - Built in stored procedures for many different languages
     * Use with caution, you don't want to distribute business logic
         
-#### Exercise 1
-... fill this in ...
+> #### Exercise 1
+> ... fill this in ...
 
 [[<- BACK|Practice]] - [[NEXT ->|Redis]]

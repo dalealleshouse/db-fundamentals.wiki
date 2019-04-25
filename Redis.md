@@ -1,4 +1,4 @@
-Key Value Store
+Redis is a Key Value Store
 
 Incredible performance
 

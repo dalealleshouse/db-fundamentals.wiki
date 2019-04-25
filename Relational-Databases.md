@@ -12,7 +12,6 @@ have worked with a relational database before.
     basis in relational set theory)
 - You don't need to know in advance how you will use the data
 - Design first - then enter data that conforms to the definition
-- Data invariants are enforced via constraints
 
 > #### Aside
 >
@@ -25,6 +24,27 @@ have worked with a relational database before.
 > | attribute           | column    |
 > | tuple               | row       |
 
+> #### Key Concept
+>
+> This following trade-offs/advantages/shortcomings are *generalizations*, this
+> may not be true of all systems.
+
+Trade-offs:
+- CAP - Consistency is always prioritized and partition tolerance is rarely an
+    option
+- PACELC - Consistency over Latency
+- ACID
+
+Advantages:
+- Mature tooling 
+- Ubiquity
+- Flexible query language (SQL)
+
+Shortcomings:
+- Single point of failure
+- Impedance Mismatch
+    * data in tables and rows, applications *NEVER* consume data this way.
+    * Typically overcome via an ORM (painful)
 
 More Resources for the Brave and True:
 - Theory and Practice of Relational Algebra: Transforming Relational Algebra to

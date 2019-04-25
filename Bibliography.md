@@ -18,3 +18,9 @@
     (https://www.amazon.com/Seven-Databases-Weeks-Modern-Movement-ebook/dp/B07CYLX6FD/)
 - CAP Twelve Years Later: How the "Rules" Have Changed - Eric Brewer
     (https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed)
+- Theory and Practice of Relational Algebra: Transforming Relational Algebra to
+    SQL - Lucie Molkova
+    (https://www.amazon.com/Theory-Practice-Relational-Algebra-Transforming/dp/3847326848/)
+- NoSQL and SQL Data Modeling: Bringing Together Data, Semantics, and Software -
+    Ted Hills
+    (https://www.amazon.com/NoSQL-SQL-Data-Modeling-Semantics/dp/1634621093/)

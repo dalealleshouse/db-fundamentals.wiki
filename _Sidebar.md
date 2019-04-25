@@ -6,6 +6,8 @@
     * [[PACELC Theorem]]
     * [[ACID vs BASE]]
     * [[Indexes]]
+    * [[Relational Databases]]
+    * [[NoSQL Databases]]
 - [[Practice]]
     * [[PostgreSQL]]
     * [[Redis]]

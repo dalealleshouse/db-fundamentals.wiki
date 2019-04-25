@@ -1,6 +1,8 @@
-The author profusely apologizes in advance for including this section. While
-this surely *seems* to be common sense, the engineering mindset is woefully
-absent from a large percentage of development efforts.
+This section is a brief description of a philosophy for making appropriate
+technology decisions. A full treatment of the topic falls outside the scope of
+the workshop. However, this way of thinking will have a more positive impact on
+any software career than other concept. It would be difficult to overstate the
+importance.
 
 The Myopic Mindset:
 - All software is reducible to a Turing machine; therefore, it's conceptually

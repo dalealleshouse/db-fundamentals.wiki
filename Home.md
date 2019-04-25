@@ -12,8 +12,6 @@ choose an appropriate database technology for his/her application.
     * [[PACELC Theorem]]
     * [[ACID vs BASE]]
     * [[Indexes]]
-    * [[Relational Database Generalities]]
-    * [[NoSQL Generalities]]
 - [[Practice]] (including super cool coding exercises)
     * [[PostgreSQL]]
     * [[Redis]]

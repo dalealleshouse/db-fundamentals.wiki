@@ -4,7 +4,7 @@ experience with a few of the more popular databases available today.
 > #### Aside 
 >
 > There are several classes of databases (e.g. wide column stores, full text
-> catalogs, graph databases, etc...) that aren't even mentioned. Keep this in
+> catalogs, graph, temporal, etc...) that aren't even mentioned. Keep this in
 > mind while you're designing solutions. System design/architecture should
 > always begin with research into the current state of the art.
 

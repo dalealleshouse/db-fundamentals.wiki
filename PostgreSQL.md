@@ -30,4 +30,8 @@ Extras
 > #### Exercise 1
 > ... fill this in ...
 
+More Resources for the Brave and True:
+- Postgres Docs: https://www.postgresql.org/
+- Postgres Repo: https://github.com/postgres/postgres
+
 [[<- BACK|Practice]] - [[NEXT ->|Redis]]

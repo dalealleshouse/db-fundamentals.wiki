@@ -2,9 +2,12 @@ Redis is classified as Key Value Store, but it does much more.
 
 Backstory
 - REmote DIctionary Service
-- Created by Salvatore Snafilippo to solve a scale problem for his startup
-- Written in C
+- Created by Salvatore Snafilippo to solve a scale problem with a real time web
+    log analyzer
 - Released as an open source project in 2009
+- Pivotal became the project sponsor in 2013
+- Redis Labs became the project sponsor in 2015
+- BSD open source licence
 
 What You Need to Know
 - In memory, durability is optional

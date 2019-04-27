@@ -16,14 +16,13 @@ What You Need to Know
 - Store complex data (not as robust as a document store)
 - Supports atomic set based operations 
 - Basic support for transactions
-- Typical uses
-    * Cache
-    * Blocking queue
-    * Pub-sub system
-    * Distributed data structures
+- Trade offs
+    * CAP - Availability is highest priority
+    * PACELC - Latency over Consistency
+    * BASE
 
 > #### Key Concept
-
+>
 > The fact that Redis holds the entire dataset in memory has profound
 > implications. For caching applications, data is never persisted so it's
 > irrelevant. When durability is configured, data is typically only written to
@@ -40,6 +39,11 @@ Extras
     * Stream
     * Geospatial data
     * JSON with plugin
+- Typical uses
+    * Cache
+    * Blocking queue
+    * Pub-sub system
+    * Distributed data structures
 
 > #### Key Concept
 >

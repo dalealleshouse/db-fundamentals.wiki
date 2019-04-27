@@ -11,7 +11,7 @@ Backstory
 
 What You Need to Know
 - Entire dataset is held in memory
-- Durability is optically configurable
+- Durability is optionally configurable
 - Incredible performance (think web scale)
 - Store complex data (not as robust as a document store)
 - Supports atomic set based operations 

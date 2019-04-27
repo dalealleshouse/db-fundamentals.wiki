@@ -10,12 +10,28 @@ Backstory
 - BSD open source licence
 
 What You Need to Know
-- In memory, durability is optional
-    * The way data is persisted is configurable
-    * Data written to disk every ~2 sec
-- Incredible performance
-- Trades speed for durability
+- Entire dataset is held in memory
+- Durability is optically configurable
+- Incredible performance (think web scale)
 - Store complex data (not as robust as a document store)
+- Supports atomic set based operations 
+- Basic support for transactions
+- Typical uses
+    * Cache
+    * Blocking queue
+    * Pub-sub system
+    * Distributed data structures
+
+> #### Key Concept
+
+> The fact that Redis holds the entire dataset in memory has profound
+> implications. For caching applications, data is never persisted so it's
+> irrelevant. When durability is configured, data is typically only written to
+> disk every ~2 seconds. In the event of failure, up the last ~2 seconds of data
+> can be lost forever.
+
+Extras
+- Supported data types
     * Lists of strings
     * Sets of string
     * Sorted sets of strings
@@ -24,26 +40,12 @@ What You Need to Know
     * Stream
     * Geospatial data
     * JSON with plugin
-- Supports atomic set based operations 
-- Can be used as a simple hash table, blocking queue, or pub-sub system
-- Basic support for transactions
 
-Many people think Redis is simply for caching data - that a gross
-mischaracterization.
+> #### Key Concept
+>
+> Many people think Redis is simply for caching data - that a gross
+> mischaracterization.
 
-Complex data types
-- hashes
-- sets
-- sorted sets
-- lists
-
-Collections can store 2^32 elements per key
-
-
-
-Increased risk of data loss in the event of a hardware failure
-
-Typical use case is caching
 
 > #### Exercise 1
 > ... fill this in ...

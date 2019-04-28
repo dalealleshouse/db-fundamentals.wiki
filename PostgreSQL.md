@@ -26,6 +26,10 @@ Extras
     * much more
 - Built in stored procedures for many different languages
     * Use with caution, you don't want to distribute business logic
+- Support for JSON data
+    * Store data similar to document databases
+    * No features associated with document databases, it's simply JSON stored in
+        a relational table
         
 > #### Exercise 1
 > ... fill this in ...

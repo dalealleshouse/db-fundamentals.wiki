@@ -12,6 +12,5 @@
     * [[PostgreSQL]]
     * [[Redis]]
     * [[MongoDB]]
-    * [[NoSQL on PostgreSQL]]
 - [[Conclusion]]
 - [[Bibliography]]

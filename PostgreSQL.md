@@ -1,13 +1,13 @@
 PostgreSQL is a relational database
 
 Backstory
-- Completely Open Source
 - Originally created at UC Berkeley in early 1970s
     * Interactive Graphics and Retrieval Systems or "Ingres"
     * Improved version launched in 1980s - post-ingres or Postgres for short
     * Project abandoned by UC Berkeley in 1993
     * Picked us as open source as Postgres95 in 1995
     * Renamed to PostgreSQL in 1996 when SQL support was added
+- PostgreSQL Licence (similar to BSD or MIT)
 
 What You Need to Know
 - Horizontal scale and sharding are notoriously difficult

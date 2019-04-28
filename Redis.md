@@ -1,7 +1,25 @@
 Redis is classified as Key Value Store, but it does much more.
+- Distributed data structures
+- Supported data types
+    * Lists of strings
+    * Sets of string
+    * Sorted sets of strings
+    * Hash Tables with key and value of string
+    * HyperLogLogs (Cardinality of multi-sets)
+    * Geospatial data
+- Typical uses
+    * Cache
+    * Blocking queue
+    * Pub-sub system
+
+> #### Key Concept
+>
+> Many people think Redis is simply for caching data - that a gross
+> mischaracterization.
 
 Backstory
-- REmote DIctionary Service
+- REmote DIctionary Service (Hash table was the first implemented data
+    structure)
 - Created by Salvatore Snafilippo to solve a scale problem with a real time web
     log analyzer
 - Released as an open source project in 2009
@@ -15,20 +33,7 @@ What You Need to Know
 - Incredible performance (think web scale)
 - Supports atomic set based operations 
 - Basic support for transactions
-- Supported data types
-    * Lists of strings
-    * Sets of string
-    * Sorted sets of strings
-    * Hash Tables with key and value of string
-    * HyperLogLogs
-    * Stream
-    * Geospatial data
-- Typical uses
-    * Cache
-    * Blocking queue
-    * Pub-sub system
-    * Distributed data structures
-- Trade offs
+- Trade offs (there is nuance here)
     * CAP - Availability is highest priority
     * PACELC - Latency over Consistency
     * BASE
@@ -43,18 +48,12 @@ What You Need to Know
 
 Extras
 - Redis Modules: https://redis.io/modules
-    - JSON as supported data type
+    - JSON 
     - Full text search
     - Neural networks
-    - SQL Support
+    - SQL 
     - Time series
     - many many more
-
-> #### Key Concept
->
-> Many people think Redis is simply for caching data - that a gross
-> mischaracterization.
-
 
 > #### Exercise 1
 > ... fill this in ...

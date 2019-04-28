@@ -13,9 +13,21 @@ What You Need to Know
 - Entire dataset is held in memory
 - Durability is optionally configurable
 - Incredible performance (think web scale)
-- Store complex data (not as robust as a document store)
 - Supports atomic set based operations 
 - Basic support for transactions
+- Supported data types
+    * Lists of strings
+    * Sets of string
+    * Sorted sets of strings
+    * Hash Tables with key and value of string
+    * HyperLogLogs
+    * Stream
+    * Geospatial data
+- Typical uses
+    * Cache
+    * Blocking queue
+    * Pub-sub system
+    * Distributed data structures
 - Trade offs
     * CAP - Availability is highest priority
     * PACELC - Latency over Consistency
@@ -30,20 +42,13 @@ What You Need to Know
 > can be lost forever.
 
 Extras
-- Supported data types
-    * Lists of strings
-    * Sets of string
-    * Sorted sets of strings
-    * Hash Tables with key and value of string
-    * HyperLogLogs
-    * Stream
-    * Geospatial data
-    * JSON with plugin
-- Typical uses
-    * Cache
-    * Blocking queue
-    * Pub-sub system
-    * Distributed data structures
+- Redis Modules: https://redis.io/modules
+    - JSON as supported data type
+    - Full text search
+    - Neural networks
+    - SQL Support
+    - Time series
+    - many many more
 
 > #### Key Concept
 >

@@ -31,4 +31,4 @@ More Resources for the Brave and True:
 - MongoDB Docs: https://www.mongodb.com/
 - MongoDB Repo: https://github.com/mongodb/mongo
 
-[[<- BACK|Redis]] - [[NEXT ->|Conclusion]]
+[[<- BACK|Redis]] - [[NEXT ->|Part 2 Conclusion]]

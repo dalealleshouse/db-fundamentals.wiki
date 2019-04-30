@@ -47,4 +47,4 @@ More Resources for the Brave the True:
 - The Effective Engineer: How to Leverage Your Efforts In Software Engineering
     to Make a Disproportionate and Meaningful Impact by Edmond Lau
 
-[[<- BACK|Introduction]] - [[NEXT ->|Theory]]
+[[<- BACK|Part 1 Introduction]] - [[NEXT ->|Theory]]

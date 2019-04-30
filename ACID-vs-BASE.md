@@ -106,4 +106,4 @@ result.
 
 [[Answers 3]]
 
-[[<- BACK|PACELC Theorem]] - [[NEXT ->|Indexes]]
+[[<- BACK|PACELC Theorem]] - [[NEXT ->|Relational Databases]]

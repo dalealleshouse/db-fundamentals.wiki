@@ -51,4 +51,4 @@ More Resources for the Brave and True:
     SQL
     https://www.amazon.com/Theory-Practice-Relational-Algebra-Transforming/dp/3847326848/ref=sr_1_3
 
-[[<- BACK|Indexes]] - [[NEXT ->|NoSQL Databases]]
+[[<- BACK|ACID vs BASE]] - [[NEXT ->|NoSQL Databases]]

@@ -27,4 +27,4 @@ provide a starting point.
 
 What are you waiting for? Start the first exercise!
 
-[[<- BACK|NoSQL Databases]] - [[NEXT ->|PostgreSQL]]
+[[<- BACK|Part 2 Introduction]] - [[NEXT ->|PostgreSQL]]

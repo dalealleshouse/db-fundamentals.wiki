@@ -59,4 +59,4 @@ More Resources for the Brave and True:
 - NoSQL and SQL Data Modeling: Bringing Together Data, Semantics, and Software
     https://www.amazon.com/NoSQL-SQL-Data-Modeling-Semantics/dp/1634621093/
 
-[[<- BACK|Relational Databases]] - [[NEXT ->|Practice]]
+[[<- BACK|Relational Databases]] - [[NEXT ->|Part 1 Conclusion]]

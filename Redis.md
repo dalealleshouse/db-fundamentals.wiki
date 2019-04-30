@@ -14,7 +14,7 @@ Redis is classified as Key Value Store, but it does much more.
 
 > #### Key Concept
 >
-> Many people think Redis is simply for caching data - that a gross
+> Many people think Redis is simply for caching data, that a gross
 > mischaracterization.
 
 Backstory

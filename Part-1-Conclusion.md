@@ -20,6 +20,8 @@ Minimum questions that must be answered before choosing a database:
 The information presented here is only a starting point. Plan to spend a
 reasonable amount of time researching the available options.
 
+PLEASE GIVE ME FEEDBACK SO I CAN IMPROVE!!!!
+
 So... what are you waiting for? Head on over the [[Bibliography]] and start
 researching!
 

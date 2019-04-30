@@ -10,7 +10,6 @@
 - [[NoSQL Databases]]
 - [[Part 1 Conclusion]]
 
----
 [[Indexes]] - Bonus Content
 
 ## Part 2

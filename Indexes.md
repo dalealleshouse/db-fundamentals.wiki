@@ -83,4 +83,4 @@ More Resources for the Brave and True:
 - Postgres Repo: https://github.com/postgres/postgres
 - MongoDB Repo: https://github.com/mongodb/mongo
 
-[[<- BACK|ACID vs BASE]] - [[NEXT ->|Relational Databases]]
+[[<- BACK|Part 1 Conclusion]] - [[NEXT ->|Relational Databases]]

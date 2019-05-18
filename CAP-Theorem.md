@@ -18,7 +18,7 @@ Possibly one of the most misunderstood theorems in software engineering.
     had read the original paper.
 
 Stated Succinctly: In the event of a network partition, distributed systems can
-only have two out of three CAP quality attributes, so choose wisely...
+only have two out of three CAP attributes, so choose wisely...
 - *Distributed* is a key word here, CAP does not apply to single node systems
     because they are not partition tolerant
 
@@ -84,7 +84,7 @@ What happens when you forgo...
 WARNING: This is just an abstraction!
 
 ![Magritte Pipe](MagrittePipe.jpg)
-- In reality, the CAP quality attributes aren't a binary proposition
+- In reality, the CAP attributes aren't a binary proposition
 - More like dials than light switches
 - "The modern CAP goal should be to maximize combinations of consistency and
     availability that make sense for the specific application." - Eric Brewer
@@ -103,8 +103,8 @@ This first questions when choosing a database solution:
 
 > #### Quiz 1
 >
-> Identify the appropriate CAP quality attribute (consistency, availability, or
-> partition tolerance) to forgo for each use case:
+> Assuming partition tolerance is a requirement, identify the appropriate CAP
+> attribute (consistency or availability) to forgo for each use case:
 > 1. Financial transactions
 > 1. Social media applications
 > 1. Content management

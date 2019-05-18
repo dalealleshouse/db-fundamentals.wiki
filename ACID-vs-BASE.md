@@ -2,8 +2,11 @@ ACID and BASE represent design philosophies at opposite ends of the
 consistency-availability spectrum.
 
 ## ACID Consistency Model
-ACID is often times used as a synonym for transaction. However, some systems
-offer ACID transaction guarantees and some do not.
+
+> #### Aside
+>
+> ACID is often times used as a synonym for transaction. However, some systems
+> offer ACID transaction guarantees and some do not.
 
 <pre>
     <b>A</b>tomicity
@@ -14,7 +17,8 @@ offer ACID transaction guarantees and some do not.
 
 ACID defined:
 - **Atomic**: All operations within a transaction succeed as a whole or every
-    operation is rolled back.
+    operation is rolled back. This is highly correlated with linearizability or
+    sequential consistency.
 - **Consistent**: Transactions always begin and end in a consistent state
     (consistent meaning conforming to constraints)
 - **Isolated**: Every transaction is necessarily isolated from all other
@@ -30,8 +34,8 @@ ACID defined:
 
 
 Implications:
-- Consistency is prioritized over all other quality attributes (performance,
-    throughput, partition tolerance, availability, etc..)
+- Consistency is prioritized over all other non functional requirements
+    (performance, throughput, partition tolerance, availability, etc..)
 - Requires sophisticated locking mechanisms.
 - Horizontal scale and redundancy are necessarily complex.
 

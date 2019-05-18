@@ -1,12 +1,11 @@
 This section introduces theoretical concepts that are germane to choosing a
-database technology. Don't worry, there will be hands on exercises in the next
-section.
+database technology. Don't worry, there will be hands on exercises in Part 2.
 
 ## Purpose
 
 - Identify common trade-offs associated with selecting a database technology
 - Briefly describe the theoretical foundations of the trade-offs (don't worry,
-    mathematical proofs are absent in this workshop)
+    this workshop is certified mathematical proof free)
 - Provide resources for further investigation
 
 The goal is to dive deep enough to facilitate informed technology decisions

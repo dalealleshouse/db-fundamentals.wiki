@@ -20,6 +20,7 @@ Possibly one of the most misunderstood theorems in software engineering.
 Stated Succinctly: In the event of a network partition, distributed systems can
 only have two out of three CAP quality attributes, so choose wisely...
 - *Distributed* is a key word here, CAP does not apply to single node systems
+    because they are not partition tolerant
 
 ![CAP Theorem](CAP-Theorem.png)
 
@@ -66,6 +67,19 @@ What happens when you forgo...
     * Examples: Single site database, LDAP
 
     ![Forgo Partition Tolerance](forgo-partition-tolerance.png)
+
+> #### Group Exercise
+>
+> 3 volunteers act as database node that maintain a shared counter and respond
+> to queries from the facilitator.
+>
+> Arrange the database nodes in the following partition tolerant configurations:
+> 1. Consistency prioritized - Single master node (read/write), two slave nodes
+>    (read only)
+> 1. Consistency prioritized - Three read/write nodes
+> 1. Availability prioritized - Single master node (read/write), two slave nodes
+>    (read only) 
+> 1. Availability prioritized - Three read/write nodes
 
 WARNING: This is just an abstraction!
 

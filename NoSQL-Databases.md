@@ -9,7 +9,7 @@ horribly overloaded.
 
 - NoSQL typically refers to any data store that is not relational
 - Some data stores classified as NoSQL actually support SQL (e.g. Cassandra)
-- Schema-free
+- Schema-free (possibly schema-flexible is more appropriate)
 - Data is stored in a blob
     * ACID is less critical because data for a single record is stored in a
         single document
@@ -43,14 +43,32 @@ Advantages:
 - Designed for Web Scale (throughput is prioritized)
 - Typically easy to implement and configure
 - Flexible data models
-- Complex queries are trivial
+- Complex queries are trivial (assuming all desired data is stored in a single
+    entity)
 - Little to no impedance (data is stored the way it's used)
 
 Shortcomings:
 - Non-standard query language
 - Projections that span collections is difficult
 - Maintaining data invariants is the developers responsibility
-- Advanced aggregations is problematic
+- Advanced aggregations are problematic
+
+> #### Quiz 6
+>
+> Which of the following requirements are generally best served by NoSQL
+> databases
+>
+> - Diverse reporting
+> - Postmodern neo-Marxist's university domination
+> - Strict enforcement of data integrity
+> - High availability
+> - Semi-structured data
+> - Object persistence
+> - ACID transactions
+> - Perpetuating modernist dogma
+> - High throughput (thousands of request per second)
+>
+> [[Answers|Answers 6]]
 
 More Resources for the Brave and True:
 - Designing Data-Intensive Applications: The Big Ideas Behind Reliable,

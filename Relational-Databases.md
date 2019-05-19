@@ -53,15 +53,15 @@ Shortcomings:
 > Which of the following requirements are generally best served by relational
 > databases
 >
-> 1. Diverse reporting
-> 1. Postmodern neo-Marxist's university domination
-> 1. Strict enforcement of data integrity
-> 1. High availability
-> 1. Semi-structured data
-> 1. Object persistence
-> 1. ACID transactions
-> 1. Perpetuating modernist dogma
-> 1. High throughput (thousands of request per second)
+> - Diverse reporting
+> - Postmodern neo-Marxist's university domination
+> - Strict enforcement of data integrity
+> - High availability
+> - Semi-structured data
+> - Object persistence
+> - ACID transactions
+> - Perpetuating modernist dogma
+> - High throughput (thousands of request per second)
 >
 > [[Answers|Answers 5]]
 

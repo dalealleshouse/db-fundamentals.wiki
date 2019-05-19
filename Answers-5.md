@@ -15,8 +15,8 @@ databases
 > No - relational databases do not have intrinsic support for semi-structured
 > data
 - Object persistence
-> No - there is an impedance mismatch between the way relational databases store
-> data and the way objects are consumed
+> No - there is impedance between the way relational databases store data and
+> the way objects are consumed
 - ACID transactions
 > Yes - most relational databases support ACID transactions
 - Perpetuating modernist dogma

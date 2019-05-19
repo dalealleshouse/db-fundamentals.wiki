@@ -42,8 +42,10 @@ Advantages:
 
 Shortcomings:
 - Single point of failure
-- Impedance Mismatch
-    * data in tables and rows, applications *NEVER* consume data this way.
+- Difficult to horizontally scale
+- Impedance between the way data is stored and consumed
+    * data is stored in tables and rows, applications *NEVER* consume data this
+        way.
     * Typically overcome via an ORM (painful)
 
 > #### Quiz 5

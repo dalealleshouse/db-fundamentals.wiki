@@ -1,7 +1,7 @@
 # Answers Quiz 1
 
-Identify the appropriate CAP quality attribute (consistency, availability, or
-partition tolerance) to forgo for each use case:
+Assuming partition tolerance is a requirement, identify the appropriate CAP
+attribute (consistency or availability) to forgo for each use case:
 1. Financial transactions
 > Availability, making financial decisions based on stale data could result in
 > financial harm.

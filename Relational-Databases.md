@@ -1,4 +1,4 @@
-This section is particularly laconic because it's assumed that most participants
+This section is particularly brief because it's assumed that most participants
 have worked with a relational database before.
 
 - Built on set theory branch called *relational algebra*
@@ -15,8 +15,7 @@ have worked with a relational database before.
 
 > #### Aside
 >
-> It's beyond annoying that SQL and relational algebra have different
-> nomenclature:
+> It's annoying that SQL and relational algebra have different nomenclature:
 >
 > | Relational Algebra  | SQL       |
 > |-------------------- |-----      |
@@ -39,12 +38,30 @@ Advantages:
 - Mature tooling 
 - Ubiquity
 - Flexible query language (SQL)
+- Ad hoc queries spanning data entities
 
 Shortcomings:
 - Single point of failure
 - Impedance Mismatch
     * data in tables and rows, applications *NEVER* consume data this way.
     * Typically overcome via an ORM (painful)
+
+> #### Quiz 5
+>
+> Which of the following requirements are generally best served by relational
+> databases
+>
+> 1. Diverse reporting
+> 1. Postmodern neo-Marxist's university domination
+> 1. Strict enforcement of data integrity
+> 1. High availability
+> 1. Semi-structured data
+> 1. Object persistence
+> 1. ACID transactions
+> 1. Perpetuating modernist dogma
+> 1. High throughput (thousands of request per second)
+>
+> [[Answers|Answers 5]]
 
 More Resources for the Brave and True:
 - Theory and Practice of Relational Algebra: Transforming Relational Algebra to

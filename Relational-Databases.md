@@ -47,6 +47,7 @@ Shortcomings:
     * data is stored in tables and rows, applications *NEVER* consume data this
         way.
     * Typically overcome via an ORM (painful)
+- Versioning/backwards compatibility with continuous deployments
 
 > #### Quiz 5
 >

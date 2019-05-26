@@ -10,7 +10,6 @@ experience with a few of the more popular databases available today.
 
 ## Purpose
 
-- Identify the trade-offs associated with specific database technologies
 - Provide the opportunity for participants to gain *compendious* hands on
     experience with specific database technologies
 - Have fun playing with databases

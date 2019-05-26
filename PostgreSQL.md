@@ -10,16 +10,23 @@ Backstory
 - PostgreSQL Licence (similar to BSD or MIT)
 
 What You Need to Know
-- Horizontal scale and sharding are notoriously difficult
+- Horizontal scale is notoriously difficult
     * Intended to run as a single server with no partition tolerance
+    * It is possible to horizontally scale via sharding
 - Trade-offs
     * CAP - Forgoes partition tolerance
     * PACELC - Consistency over Latency
     * ACID (not all relational databases are ACID complaint e.g. MySQL)
 
+> #### Aside
+>
+> Sharding is splitting up a large table into several smaller tables that run on
+> different databases that share nothing. A common scenario is to split up data
+> geographically.
+
 Extras
 - Many domain specific plug ins
-    * Natural language processing
+    * natural language processing
     * multidimensional indexing
     * geographic queries
     * custom data types
